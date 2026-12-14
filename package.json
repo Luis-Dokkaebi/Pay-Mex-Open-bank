@@ -1,0 +1,26 @@
+{
+  "name": "pay-mex-open-bank",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paymex × Openbank — propuesta ejecutiva y plataforma de demostración (datos sintéticos).",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
