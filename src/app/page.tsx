@@ -9,10 +9,12 @@ import { PilotPlanner } from "@/components/PilotPlanner";
 import { Principles } from "@/components/Principles";
 import { Roadmap } from "@/components/Roadmap";
 import { UseCase } from "@/components/UseCase";
+import { OrquestacionN4 } from "@/components/OrquestacionN4";
 
 export default function Home() {
   return (
     <>
+      <OrquestacionN4 sitio="Pay Mex Open Bank" modulo="Open banking y red de agentes" />
       <Hero />
       <Principles />
       <Ecosystem />
